@@ -1,0 +1,776 @@
+{
+  "data_edicao": "Segunda-feira, 23 de novembro de 2026",
+  "data_geracao": "23/11/2026 · 05:00",
+  "janela": "9/nov/2026–23/nov/2026",
+  "periodo_recente": "9/nov/2026 a 23/nov/2026",
+  "temas": {
+    "cartoes": {
+      "resumo": "O mercado de cartões brasileiro cresceu 6,6% no terceiro trimestre, movimentando R$ 1,2 trilhão, mas a Abecs reduziu projeções para 2026 e a inadimplência atingiu 10%. Simultaneamente, o Pix consolida sua dominância com 55,2% das transações, enquanto juros no rotativo explodem a 451,7% ao ano, pressionando endividamento do consumidor.",
+      "termometro": "negativo",
+      "noticias": [
+        {
+          "titulo": "Inadimplência do cartão de crédito chega a 10% do terceiro trimestre de 2026",
+          "fonte": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/11/inadimplencia-do-cartao-de-credito-chega-a-10-do-terceiro-trimestre-de-2026.shtml",
+          "destaque": "Inadimplência do cartão de crédito atingiu 10% no terceiro trimestre, refletindo pressão financeira do consumidor",
+          "categoria": "Mercado",
+          "impacto": "alto",
+          "data_pub": "09/nov/2026",
+          "tambem_em": [
+            "pagamentos",
+            "bancos"
+          ]
+        },
+        {
+          "titulo": "Cartões crescem 6,6% no trimestre, mas Abecs reduz projeção para 2026",
+          "fonte": "Finsiders Brasil",
+          "url": "https://finsidersbrasil.com.br/pagamentos/cartoes/mercado-de-cartoes-movimenta-r-12-tri-no-3o-trimestre/",
+          "destaque": "Mercado de cartões movimentou R$ 1,2 trilhão no terceiro trimestre com crescimento de 6,6%, mas associação reduz previsões anuais",
+          "categoria": "Mercado",
+          "impacto": "alto",
+          "data_pub": "09/nov/2026",
+          "tambem_em": [
+            "pagamentos"
+          ]
+        },
+        {
+          "titulo": "Juro do cartão de crédito rotativo sobe a 451,7% ao ano em setembro, mostra BC",
+          "fonte": "Valor Econômico",
+          "url": "https://valor.globo.com/financas/noticia/2026/10/29/juro-do-cartao-de-credito-rotativo-sobe-a-4517percent-ao-ano-em-setembro-mostra-bc.ghtml",
+          "destaque": "Taxa de juros do rotativo atingiu 451,7% ao ano, mantendo patamar extremamente elevado e penalizando consumidores endividados",
+          "categoria": "Regulatório",
+          "impacto": "alto",
+          "data_pub": "29/out/2026",
+          "tambem_em": [
+            "bancos",
+            "pagamentos"
+          ]
+        },
+        {
+          "titulo": "Pix concentra 55,2% das transações no 1º semestre, diz BC",
+          "fonte": "Poder360",
+          "url": "https://www.poder360.com.br/poder-economia/pix-concentra-552-das-t-ransacoes-no-1o-semestre-diz-bc/",
+          "destaque": "Pix já representa 55,2% de todas as transações de varejo, consolidando transformação do mercado de pagamentos",
+          "categoria": "Tendência",
+          "impacto": "alto",
+          "data_pub": "26/out/2026",
+          "tambem_em": [
+            "pagamentos"
+          ]
+        },
+        {
+          "titulo": "Cresol expande atuação no mercado de pagamentos com nova maquininha",
+          "fonte": "G1",
+          "url": "https://g1.globo.com/pr/parana/especial-publicitario/cresol/guia-de-solucoes-financeiras/noticia/2026/11/23/cresol-expande-atuacao-no-mercado-de-pagamentos-com-nova-maquininha.ghtml",
+          "destaque": "Cooperativa Cresol lança nova solução de maquininha, expandindo competição no segmento de adquirência",
+          "categoria": "Competição",
+          "impacto": "médio",
+          "data_pub": "23/nov/2026",
+          "tambem_em": [
+            "pagamentos"
+          ]
+        },
+        {
+          "titulo": "Parcelado sem juros do cartão não leva consumidor ao rotativo nem aumenta inadimplência, diz estudo",
+          "fonte": "Repórter PB",
+          "url": "https://www.reporterpb.com.br/noticia-extra/2026/11/11/parcelado-sem-juros-do-cartao-nao-leva-consumidor-ao-rotativo-nem-aumenta-inadimplencia-diz-estudo/140620.html",
+          "destaque": "Estudo aponta que parcelamento sem juros não induz comportamentos de risco, sugerindo alternativa ao rotativo predatório",
+          "categoria": "Tendência",
+          "impacto": "médio",
+          "data_pub": "11/nov/2026",
+          "tambem_em": [
+            "pagamentos"
+          ]
+        }
+      ]
+    },
+    "pagamentos": {
+      "resumo": "O Pix completa 6 anos consolidado como principal meio de pagamento instantâneo brasileiro, movimentando R$ 35,4 trilhões e superando 1 bilhão de chaves cadastradas, enquanto avança para pagamentos offline e integração europeia. Paralelamente, o Open Finance amplia sua governança com 290 milhões de consentimentos, e stablecoins emergem como alternativa para pagamentos B2B internacionais, desafiando regulações.",
+      "termometro": "positivo",
+      "noticias": [
+        {
+          "titulo": "Pix completa seis anos, movimenta R$ 35,4 tri e muda a disputa entre bancos e fintechs",
+          "fonte": "Finsiders Brasil",
+          "url": "https://finsidersbrasil.com.br/pix-6-anos/pix-completa-seis-anos-movimenta-r-354-tri-e-muda-a-disputa-entre-bancos-e-fintechs/",
+          "destaque": "Pix movimenta R$ 35,4 trilhões em 6 anos e redimensiona competição entre bancos e fintechs",
+          "categoria": "Mercado",
+          "impacto": "alto",
+          "data_pub": "16/nov/2026",
+          "tambem_em": [
+            "bancos",
+            "fintechs",
+            "cartoes"
+          ]
+        },
+        {
+          "titulo": "Pix Completa 6 Anos e Entra em Nova Fase: BC Prepara Pagamentos Offline e Integração com a Europa",
+          "fonte": "Forbes Brasil",
+          "url": "https://forbes.com.br/forbes-money/2026/11/pix-completa-6-anos-e-entra-em-nova-fase-bc-prepara-pagamentos-offline-e-integracao-com-a-europa/",
+          "destaque": "BC prepara pagamentos offline do Pix e integração com Europa, marcando nova fase de expansão",
+          "categoria": "Tecnologia",
+          "impacto": "alto",
+          "data_pub": "18/nov/2026",
+          "tambem_em": [
+            "bancos",
+            "fintechs"
+          ]
+        },
+        {
+          "titulo": "Novas regras reforçam segurança e ampliam uso do Open Finance por clientes pessoas jurídicas",
+          "fonte": "Banco Central do Brasil",
+          "url": "https://www.bcb.gov.br/detalhenoticia/21313/noticia",
+          "destaque": "BC estabelece novas regras para expandir Open Finance entre pessoas jurídicas com reforço de segurança",
+          "categoria": "Regulatório",
+          "impacto": "alto",
+          "data_pub": "09/nov/2026",
+          "tambem_em": [
+            "bancos",
+            "fintechs"
+          ]
+        },
+        {
+          "titulo": "Open Finance chega a 290 milhões de consentimentos e testa governança",
+          "fonte": "Finsiders Brasil",
+          "url": "https://finsidersbrasil.com.br/economia-open/open-finance-chega-a-290-milhoes-de-consentimentos-e-testa-governanca/",
+          "destaque": "Open Finance alcança 290 milhões de consentimentos com testes de nova governança em andamento",
+          "categoria": "Mercado",
+          "impacto": "médio",
+          "data_pub": "18/nov/2026",
+          "tambem_em": [
+            "bancos",
+            "fintechs"
+          ]
+        },
+        {
+          "titulo": "6 anos de Pix: sistema deve superar cartões no e-commerce em 2027",
+          "fonte": "InfoMoney",
+          "url": "https://www.infomoney.com.br/minhas-financas/6-anos-de-pix-sistema-deve-superar-cartoes-no-e-commerce-em-2027/",
+          "destaque": "Pix deve ultrapassar cartões como principal método de pagamento no e-commerce brasileiro em 2027",
+          "categoria": "Tendência",
+          "impacto": "alto",
+          "data_pub": "16/nov/2026",
+          "tambem_em": [
+            "cartoes",
+            "marketplace",
+            "varejo"
+          ]
+        },
+        {
+          "titulo": "Mastercard quer que open finance mostre quem recebe os dados",
+          "fonte": "Let's Money",
+          "url": "https://www.letsmoney.com.br/noticias/mastercard-open-finance-consentimento-transparencia/",
+          "destaque": "Mastercard demanda maior transparência sobre destinatários de dados no Open Finance",
+          "categoria": "Regulatório",
+          "impacto": "médio",
+          "data_pub": "23/nov/2026",
+          "tambem_em": [
+            "cartoes",
+            "bancos"
+          ]
+        }
+      ]
+    },
+    "marketplace": {
+      "resumo": "O TikTok Shop surge como disruptor do mercado de e-commerce brasileiro, entrando no top 3 de plataformas com 22% de preferência dos consumidores, enquanto Mercado Livre e Shopee consolidam dominância com 66% do tráfego. Black Friday 2026 e datas duplas (11.11) impulsionam inovações em live commerce, logística e frete grátis, com reguladores intensificando monitoramento.",
+      "termometro": "positivo",
+      "noticias": [
+        {
+          "titulo": "TikTok Shop já é opção de compra para 22% dos consumidores e entra no top 3 do e-commerce",
+          "fonte": "Mercado&Consumo",
+          "url": "https://mercadoeconsumo.com.br/17/11/2026/ecommerce/tiktok-shop-ja-e-opcao-de-compra-para-22-dos-consumidores-e-entra-no-top-3-do-ecommerce/",
+          "destaque": "TikTok Shop alcança 22% de preferência entre consumidores brasileiros e consolida posição no top 3 do e-commerce",
+          "categoria": "Competição",
+          "impacto": "alto",
+          "data_pub": "17/nov/2026",
+          "tambem_em": [
+            "varejo"
+          ]
+        },
+        {
+          "titulo": "Vult encerra e-commerce próprio e passa a vender pelo TikTok Shop",
+          "fonte": "E-Commerce Brasil",
+          "url": "https://www.ecommercebrasil.com.br/noticias/vult-encerra-e-commerce-proprio-e-passa-a-vender-pelo-tiktok-shop",
+          "destaque": "Grande marca brasileira abandona e-commerce próprio para migrar exclusivamente para TikTok Shop",
+          "categoria": "Tendência",
+          "impacto": "alto",
+          "data_pub": "19/nov/2026",
+          "tambem_em": [
+            "varejo"
+          ]
+        },
+        {
+          "titulo": "Mercado Livre e Shopee concentram 66% do tráfego dos grandes e-commerces",
+          "fonte": "E-Commerce Brasil",
+          "url": "https://www.ecommercebrasil.com.br/noticias/mercado-livre-shopee-trafego-ecommerce-brasil",
+          "destaque": "Mercado Livre e Shopee dominam 66% do tráfego do e-commerce brasileiro, consolidando posição de liderança",
+          "categoria": "Mercado",
+          "impacto": "alto",
+          "data_pub": "16/nov/2026",
+          "tambem_em": [
+            "varejo"
+          ]
+        },
+        {
+          "titulo": "Senacon notifica plataformas de varejo digital para prevenir problemas durante a Black Friday",
+          "fonte": "Extra online",
+          "url": "https://extra.globo.com/economia/noticia/2026/11/senacon-notifica-plataformas-de-varejo-digital-para-prevenir-problemas-durante-a-black-friday.ghtml",
+          "destaque": "Autoridades notificam marketplaces visando garantir segurança e transparência nas operações de Black Friday",
+          "categoria": "Regulatório",
+          "impacto": "médio",
+          "data_pub": "20/nov/2026",
+          "tambem_em": [
+            "varejo"
+          ]
+        },
+        {
+          "titulo": "Mercado Livre lucra US$ 448 milhões no 3T26 e acelera expansão com frete grátis no Brasil",
+          "fonte": "Estadão",
+          "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/mercado-livre-lucra-us-448-milhoes-no-3t26-e-acelera-expansao-com-frete-gratis-no-brasil/",
+          "destaque": "Mercado Livre reporta lucro robusto de US$ 448 milhões e investe em frete grátis para expandir presença no Brasil",
+          "categoria": "Mercado",
+          "impacto": "alto",
+          "data_pub": "30/out/2026",
+          "tambem_em": [
+            "varejo"
+          ]
+        },
+        {
+          "titulo": "iFood transforma malha logística em nova plataforma para o varejo",
+          "fonte": "Giro News",
+          "url": "https://gironews.com/varejo-digital/ifood-transforma-malha-logistica-em-nova-plataforma-para-o-varejo/",
+          "destaque": "iFood monetiza infraestrutura logística criando plataforma de varejo, diversificando além de food delivery",
+          "categoria": "Tecnologia",
+          "impacto": "médio",
+          "data_pub": "19/nov/2026",
+          "tambem_em": [
+            "varejo"
+          ]
+        }
+      ]
+    },
+    "varejo": {
+      "resumo": "O varejo brasileiro encerra 2026 com baixo dinamismo e crescimento praticamente estagnado, apesar de eventos como Black Friday projetarem R$ 11,5 bilhões em vendas. Simultaneamente, o setor experimenta uma reconfiguração estrutural com expansão acelerada de franquias em segmentos específicos como alimentação, serviços e moda.",
+      "termometro": "neutro",
+      "noticias": [
+        {
+          "titulo": "O varejo brasileiro deve encerrar 2026 com baixo dinamismo e entrar em 2027 praticamente sem crescimento",
+          "fonte": "Revista Anamaco",
+          "url": "https://www.revistaanamaco.com.br/varejo-deve-encerrar-2026-em-ritmo-lento-",
+          "destaque": "Varejo deve fechar 2026 em ritmo lento, com projeção do Ibevar-FIA Business School indicando praticamente nenhum crescimento para 2027",
+          "categoria": "Mercado",
+          "impacto": "alto",
+          "data_pub": "18/nov/2026",
+          "tambem_em": []
+        },
+        {
+          "titulo": "Black Friday: comércio projeta R$ 11,5 bilhões em vendas, mas insegurança jurídica e custos elevados limitam crescimento",
+          "fonte": "Portal do Comércio",
+          "url": "https://portaldocomercio.org.br/acoes-institucionais/black-friday-comercio-projeta-r-115-bilhoes-em-vendas-mas-inseguranca-juridica-e-custos-elevados-limitam-contratacoes/",
+          "destaque": "Black Friday 2026 projeta R$ 11,5 bilhões em vendas, mas insegurança jurídica e custos elevados limitam potencial de crescimento e contratações",
+          "categoria": "Mercado",
+          "impacto": "alto",
+          "data_pub": "16/nov/2026",
+          "tambem_em": []
+        },
+        {
+          "titulo": "Varejo brasileiro entra na era das 'metafusões'. Entenda o que vem pela frente",
+          "fonte": "O Globo",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/11/08/varejo-brasileiro-entra-na-era-das-metafusoes-entenda-o-que-vem-pela-frente.ghtml",
+          "destaque": "Varejo brasileiro consolida estratégia de fusões e reconfiguração, com grandes empresas calibrando aberturas de lojas para equilibrar dívidas e custos de juros",
+          "categoria": "Competição",
+          "impacto": "alto",
+          "data_pub": "08/nov/2026",
+          "tambem_em": []
+        },
+        {
+          "titulo": "Consumo de alimentos cresce após proibição das bets no país, diz Abras",
+          "fonte": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/consumo-de-alimentos-cresce-apos-proibicao-das-bets-no-pais-diz-abras",
+          "destaque": "Proibição das bets impulsiona consumo em supermercados, com realocação de gastos dos consumidores para alimentos",
+          "categoria": "Tendência",
+          "impacto": "médio",
+          "data_pub": "26/out/2026",
+          "tambem_em": []
+        },
+        {
+          "titulo": "Supera mira 400 franquias impulsionada pelo envelhecimento da população",
+          "fonte": "Mercado&Consumo",
+          "url": "https://mercadoeconsumo.com.br/09/11/2026/franquias/supera-mira-400-franquias-impulsionada-pelo-envelhecimento-da-populacao/",
+          "destaque": "Supera planeja expansão para 400 franquias aproveitando oportunidade demográfica do envelhecimento populacional brasileiro",
+          "categoria": "Tendência",
+          "impacto": "médio",
+          "data_pub": "09/nov/2026",
+          "tambem_em": []
+        },
+        {
+          "titulo": "Vendas do comércio varejista de MS crescem 7% em 2026 e superam a média nacional de 1,5%",
+          "fonte": "A Crítica de Campo Grande",
+          "url": "https://acritica.net/economia/comercio-ms-cresce-7-por-cento-2026/",
+          "destaque": "Mato do Sul registra crescimento de 7% no varejo em 2026, significativamente acima da média nacional de 1,5%",
+          "categoria": "Mercado",
+          "impacto": "médio",
+          "data_pub": "13/nov/2026",
+          "tambem_em": []
+        }
+      ]
+    },
+    "tag": {
+      "resumo": "O governo intensifica a cobrança de débitos de pedágio eletrônico free flow com prazo até 16 de novembro, notificando 724 mil motoristas sobre pagamentos pendentes para evitar multas de R$ 195. A tecnologia se expande para novas rodovias, incluindo BR-040 entre RJ e Minas e trecho entre Toledo e Cascavel, consolidando o modelo de cobrança sem cancelas.",
+      "termometro": "positivo",
+      "noticias": [
+        {
+          "titulo": "Free flow: Governo do Brasil começa a enviar notificações oficiais sobre débitos pendentes",
+          "fonte": "www.gov.br",
+          "url": "https://www.gov.br/transportes/pt-br/assuntos/noticias/2026/11/free-flow-governo-do-brasil-comeca-a-enviar-notificacoes-oficiais-sobre-debitos-pendentes",
+          "destaque": "Governo inicia notificações oficiais sobre débitos pendentes de pedágio eletrônico para 724 mil motoristas com prazo até 16 de novembro",
+          "categoria": "Regulatório",
+          "impacto": "alto",
+          "data_pub": "09/nov/2026",
+          "tambem_em": [
+            "pagamentos"
+          ]
+        },
+        {
+          "titulo": "ANTT autoriza cobrança de pedágio eletrônico Free Flow na BR-040, em Simão Pereira (MG)",
+          "fonte": "www.gov.br",
+          "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-autoriza-cobranca-de-pedagio-eletronico-free-flow-na-br-040-em-simao-pereira-mg",
+          "destaque": "ANTT autoriza implementação de pedágio eletrônico free flow na BR-040 com modelo de cobrança sem cancelas",
+          "categoria": "Regulatório",
+          "impacto": "alto",
+          "data_pub": "06/nov/2026",
+          "tambem_em": []
+        },
+        {
+          "titulo": "Pedágio free flow começa a operar na BR-040 com cobrança sem cancelas",
+          "fonte": "SouBH",
+          "url": "https://soubh.uai.com.br/noticias/transito/pedagio-eletronico-na-br-040-veja-valor-e-como-pagar/",
+          "destaque": "Pedágio eletrônico free flow inicia operação na BR-040 entre Rio de Janeiro e Minas Gerais com cobrança automática",
+          "categoria": "Mercado",
+          "impacto": "alto",
+          "data_pub": "21/nov/2026",
+          "tambem_em": [
+            "pagamentos"
+          ]
+        },
+        {
+          "titulo": "Veja como vai funcionar o pedágio eletrônico entre Toledo e Cascavel; cobrança deve começar até abril de 2027",
+          "fonte": "O Presente",
+          "url": "https://www.opresente.com.br/municipios/veja-como-vai-funcionar-o-pedagio-eletronico-entre-toledo-e-cascavel-cobranca-deve-comecar-ate-abril-de-2027/",
+          "destaque": "Novo pedágio eletrônico será implementado entre Toledo e Cascavel com operação prevista para abril de 2027",
+          "categoria": "Mercado",
+          "impacto": "médio",
+          "data_pub": "23/nov/2026",
+          "tambem_em": []
+        },
+        {
+          "titulo": "Pedágio Free Flow não é à prova de falhas, veja como contestar os erros",
+          "fonte": "AutoPapo",
+          "url": "https://autopapo.com.br/noticia/pedagio-free-flow-contestacao/",
+          "destaque": "Sistema de pedágio eletrônico pode apresentar falhas; plataforma disponibiliza recurso para contestação de cobranças indevidas",
+          "categoria": "Tecnologia",
+          "impacto": "médio",
+          "data_pub": "16/nov/2026",
+          "tambem_em": [
+            "pagamentos"
+          ]
+        }
+      ]
+    },
+    "bancos": {
+      "resumo": "O Banco do Brasil registrou queda de 66,5% no lucro do 3º trimestre pressionado pela inadimplência do agronegócio que atingiu 6,92%, com guidance de lucro cortado pela metade. O cenário macroeconômico deteriorou-se com crescimento de 75% no número de superendividados em cinco anos e dívida de famílias quase dobrando, sinalizando pressão sistêmica no setor bancário.",
+      "termometro": "negativo",
+      "noticias": [
+        {
+          "titulo": "Lucro do BB cai 66,5% no 3º trimestre com inadimplência do agro",
+          "fonte": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/lucro-do-bb-cai-665-no-3o-trimestre-com-inadimplencia-do-agro",
+          "destaque": "Banco do Brasil teve lucro de R$ 1,27 bilhão no terceiro trimestre, queda de 66,5% em relação ao mesmo período do ano anterior, pressionado pela inadimplência do agronegócio",
+          "categoria": "Mercado",
+          "impacto": "alto",
+          "data_pub": "11/nov/2026",
+          "tambem_em": [
+            "fintechs"
+          ]
+        },
+        {
+          "titulo": "Inadimplência do Agro Chega a 6,92% e Pressiona Lucro do Banco do Brasil",
+          "fonte": "Forbes Brasil",
+          "url": "https://forbes.com.br/forbes-agro/2026/11/inadimplencia-do-agro-chega-a-692-e-pressiona-lucro-do-banco-do-brasil/",
+          "destaque": "Taxa de inadimplência do agronegócio atingiu 6,92%, comprometendo significativamente a lucratividade do Banco do Brasil e gerando avisos de que a conta ainda não terminou de chegar",
+          "categoria": "Mercado",
+          "impacto": "alto",
+          "data_pub": "17/nov/2026",
+          "tambem_em": []
+        },
+        {
+          "titulo": "Número de superendividados no Brasil cresceu 75% em cinco anos, diz BC",
+          "fonte": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/numero-de-superendividados-no-brasil-cresceu-75-em-cinco-anos-diz-bc",
+          "destaque": "O Banco Central divulgou que o número de superendividados cresceu 75% em um período de cinco anos, indicando deterioração estrutural do endividamento das famílias brasileiras",
+          "categoria": "Tendência",
+          "impacto": "alto",
+          "data_pub": "27/out/2026",
+          "tambem_em": [
+            "fintechs"
+          ]
+        },
+        {
+          "titulo": "Endividamento de risco ganha cerca de 2,7 milhões de brasileiros em um ano",
+          "fonte": "Fundação Getulio Vargas",
+          "url": "https://blogdoibre.fgv.br/posts/endividamento-de-risco-ganha-cerca-de-27-milhoes-de-brasileiros-em-um-ano",
+          "destaque": "Aproximadamente 2,7 milhões de brasileiros entraram em situação de endividamento de risco em apenas um ano, ampliando a pressão sobre a carteira de crédito dos bancos",
+          "categoria": "Tendência",
+          "impacto": "alto",
+          "data_pub": "17/nov/2026",
+          "tambem_em": [
+            "fintechs"
+          ]
+        },
+        {
+          "titulo": "Lucro do Santander Brasil cai 28% no 3º trimestre, para R$ 2,89 bilhões",
+          "fonte": "UOL Economia",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/10/28/santander-lucra-r-289-bilhoes-no-3o-tri-queda-de-280.ghtm",
+          "destaque": "Santander Brasil reportou queda de 28% no lucro do terceiro trimestre para R$ 2,89 bilhões, sinalizando pressão generalizada no setor bancário além do Banco do Brasil",
+          "categoria": "Mercado",
+          "impacto": "médio",
+          "data_pub": "28/out/2026",
+          "tambem_em": []
+        },
+        {
+          "titulo": "Dívida de famílias quase dobra em 5 anos e sobe mais que ativos, diz estudo",
+          "fonte": "UOL Economia",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/11/21/1-mais-rico-detem-395-do-patrimonio-financeiro-do-brasil-diz-estudo.ghtm",
+          "destaque": "Dívida de famílias quase dobrou em cinco anos e cresce mais rapidamente que os ativos, refletindo deterioração do balanço patrimonial das famílias brasileiras",
+          "categoria": "Tendência",
+          "impacto": "alto",
+          "data_pub": "21/nov/2026",
+          "tambem_em": [
+            "fintechs"
+          ]
+        }
+      ]
+    },
+    "fintechs": {
+      "resumo": "O mercado de fintechs brasileiro apresenta expansão robusta com captações recordes e investimentos estrangeiros significativos, especialmente da Revolut que planeja dobrar clientes em 2027. Regulação mais severa do crédito pelo Banco Central emerge como fator de risco para o setor em 2027.",
+      "termometro": "positivo",
+      "noticias": [
+        {
+          "titulo": "Revolut mira dobrar novos clientes no Brasil em 2027 e reserva US$ 1 bilhão para a América Latina",
+          "fonte": "Finsiders Brasil",
+          "url": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/revolut-ofensiva-brasil-dobrar-clientes-2027/",
+          "destaque": "Revolut reserva US$ 1 bilhão para expansão na América Latina e planeja dobrar novos clientes no Brasil em 2027, focando em clientes de qualidade não em quantidade",
+          "categoria": "Competição",
+          "impacto": "alto",
+          "data_pub": "09/nov/2026",
+          "tambem_em": []
+        },
+        {
+          "titulo": "Brasil desafia retração global e vê venture capital em startups saltar 56%",
+          "fonte": "Startupi",
+          "url": "https://startupi.com.br/venture-capital-startups-brasileiras-cresce-56/",
+          "destaque": "Venture capital em startups brasileiras cresce 56% desafiando retração global no período",
+          "categoria": "Mercado",
+          "impacto": "alto",
+          "data_pub": "18/nov/2026",
+          "tambem_em": []
+        },
+        {
+          "titulo": "Fintech brasileira capta R$ 240 milhões em 2026 e mira novas licenças e M&As",
+          "fonte": "Exame",
+          "url": "https://exame.com/future-of-money/fintech-brasileira-capta-r-240-milhoes-em-2026-e-mira-novas-licencas-e-mas/",
+          "destaque": "Fintech brasileira acumula R$ 240 milhões em captações em 2026 com planos de novas licenças e operações de M&A",
+          "categoria": "Mercado",
+          "impacto": "alto",
+          "data_pub": "17/nov/2026",
+          "tambem_em": []
+        },
+        {
+          "titulo": "Avenia estende Série A e soma R$ 230M captados em 2026",
+          "fonte": "Startups",
+          "url": "https://startups.com.br/negocios/rodada-de-investimento/avenia-estende-serie-a-e-soma-r-230m-captados-em-2026/",
+          "destaque": "Fintech Avenia acumula R$ 230 milhões em captações em 2026 com extensão de rodada Série A",
+          "categoria": "Mercado",
+          "impacto": "médio",
+          "data_pub": "17/nov/2026",
+          "tambem": [
+            "fintechs"
+          ],
+          "tambem_em": []
+        },
+        {
+          "titulo": "Nova capta US$ 24 milhões e quer integrar Pix, cartões e Open Finance no Brasil",
+          "fonte": "Startups",
+          "url": "https://startups.com.br/negocios/rodada-de-investimento/nova-capta-us-24m-e-sai-do-stealth-para-conectar-credito-e-pagamentos/",
+          "destaque": "Fintech Nova capta US$ 24 milhões e planeja integrar Pix, cartões e Open Finance para conectar crédito e pagamentos",
+          "categoria": "Tecnologia",
+          "impacto": "médio",
+          "data_pub": "16/nov/2026",
+          "tambem_em": [
+            "pagamentos"
+          ]
+        },
+        {
+          "titulo": "Nubank (ROXO34) segue crescendo no 3T26, mas o crédito pode virar o calcanhar de Aquiles em 2027",
+          "fonte": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/empresas/nubank-roxo34-segue-crescendo-no-3t26-mas-o-credito-pode-virar-o-calcanhar-de-aquiles-em-2027-miql/",
+          "destaque": "Nubank mantém crescimento no 3T26, mas crédito emerge como risco potencial para 2027 com aumento da regulação do Banco Central",
+          "categoria": "Regulatório",
+          "impacto": "alto",
+          "data_pub": "16/nov/2026",
+          "tambem_em": [
+            "bancos"
+          ]
+        }
+      ]
+    },
+    "loyalty": {
+      "resumo": "O mercado de loyalty e fidelização no Brasil apresenta intenso dinamismo, com programas de milhas e pontos expandindo funcionalidades e oferecendo bônus competitivos para atrair transferências. A Black Friday 2026 e parcerias estratégicas entre bancos, fintechs e companhias aéreas potencializam o acúmulo de benefícios para consumidores.",
+      "termometro": "positivo",
+      "noticias": [
+        {
+          "titulo": "Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
+          "fonte": "Melhores Destinos",
+          "url": "https://www.melhoresdestinos.com.br/milhas/smiles-bonus-80-18nov26",
+          "destaque": "Programa oferece até 80% de bônus em transferências de pontos, demonstrando escalada competitiva entre programas de milhas",
+          "categoria": "Mercado",
+          "impacto": "alto",
+          "data_pub": "18/nov/2026",
+          "tambem_em": [
+            "cartoes",
+            "bancos"
+          ]
+        },
+        {
+          "titulo": "LATAM Pass e Inter liberam troca de pontos Loop por milhas",
+          "fonte": "Let's Money",
+          "url": "https://www.letsmoney.com.br/noticias/latam-pass-inter-loop/",
+          "destaque": "Integração entre LATAM Pass e banco Inter permite converter pontos Loop em milhas, ampliando ecossistema de conversão",
+          "categoria": "Tecnologia",
+          "impacto": "alto",
+          "data_pub": "19/nov/2026",
+          "tambem_em": [
+            "cartoes",
+            "fintechs",
+            "bancos"
+          ]
+        },
+        {
+          "titulo": "Novidade no BTG Pactual: clientes podem fazer Pix e pagamentos com pontos ou cashback",
+          "fonte": "Exame",
+          "url": "https://exame.com/invest/btg-insights/novidade-no-btg-pactual-clientes-podem-fazer-pix-e-pagamentos-com-pontos-ou-cashback/",
+          "destaque": "BTG Pactual expande utilidade de pontos ao permitir Pix e pagamentos diretos, revolucionando resgate de benefícios",
+          "categoria": "Tecnologia",
+          "impacto": "alto",
+          "data_pub": "21/nov/2026",
+          "tambem_em": [
+            "cartoes",
+            "pagamentos",
+            "bancos"
+          ]
+        },
+        {
+          "titulo": "Programa de fidelidade da GOL lança funcionalidade que facilita conversão de pontos em milhas",
+          "fonte": "niddedigital.com",
+          "url": "https://niddedigital.com/programa-de-fidelidade-da-gol-lanca-funcionalidade-que-facilita-conversao-de-pontos-em-milhas/",
+          "destaque": "GOL facilita conversão de pontos em milhas, refletindo tendência de simplificação e interoperabilidade entre programas",
+          "categoria": "Tendência",
+          "impacto": "médio",
+          "data_pub": "21/nov/2026",
+          "tambem_em": [
+            "socios"
+          ]
+        },
+        {
+          "titulo": "Como acumular mais milhas comprando na Black Friday 2026",
+          "fonte": "Melhores Cartões",
+          "url": "https://www.melhorescartoes.com.br/como-acumular-milhas-black-friday.html",
+          "destaque": "Black Friday 2026 surge como oportunidade estratégica para maximizar acúmulo de milhas através de compras coordenadas",
+          "categoria": "Mercado",
+          "impacto": "médio",
+          "data_pub": "20/nov/2026",
+          "tambem_em": [
+            "cartoes",
+            "varejo"
+          ]
+        },
+        {
+          "titulo": "Os 10 cartões de crédito que mais acumulam pontos e milhas [atualizado 2026]",
+          "fonte": "Passageiro de Primeira",
+          "url": "https://passageirodeprimeira.com/melhores-cartoes-pontos-milhas/",
+          "destaque": "Atualização 2026 de ranking consolida principais cartões do mercado, indicando consolidação de players estabelecidos",
+          "categoria": "Mercado",
+          "impacto": "médio",
+          "data_pub": "16/nov/2026",
+          "tambem_em": [
+            "cartoes"
+          ]
+        }
+      ]
+    },
+    "ia": {
+      "resumo": "IA emerge como ferramenta transformadora no setor financeiro brasileiro, com empresas automatizando processos de fraude e crédito, enquanto a Black Friday 2026 expõe o crescimento paralelo de ataques sofisticados também potencializados por IA. O mercado de IA no Brasil aquece com startups como Zoop visando unicórnio e 88% das empresas vendo IA como motor principal de competitividade até 2030.",
+      "termometro": "positivo",
+      "noticias": [
+        {
+          "titulo": "Nubank demite equipe que caçava golpistas e coloca a IA no lugar",
+          "fonte": "Finsiders Brasil",
+          "url": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/nubank-demite-equipe-que-cacava-golpistas-e-coloca-a-ia-no-lugar/",
+          "destaque": "Nubank substitui equipe humana de análise antifraude por automação com IA, reduzindo fila de fraudes",
+          "categoria": "Tecnologia",
+          "impacto": "alto",
+          "data_pub": "09/nov/2026",
+          "tambem_em": [
+            "fintechs"
+          ]
+        },
+        {
+          "titulo": "Depois de fintech, Zoop quer chegar a R$ 10B vendendo IA",
+          "fonte": "Startups",
+          "url": "https://startups.com.br/negocios/depois-de-fintech-zoop-quer-chegar-a-r-10b-vendendo-ia/",
+          "destaque": "Zoop pivota de fintech para venda de soluções de IA, visando valuation de R$ 10 bilhões",
+          "categoria": "Mercado",
+          "impacto": "alto",
+          "data_pub": "16/nov/2026",
+          "tambem_em": [
+            "fintechs"
+          ]
+        },
+        {
+          "titulo": "Anatomia da fraude na Black Friday 2026: quando a IA industrializa ataques contra o e-commerce",
+          "fonte": "E-Commerce Brasil",
+          "url": "https://www.ecommercebrasil.com.br/artigos/anatomia-da-fraude-na-black-friday-2026-quando-a-ia-industrializa-ataques-contra-o-e-commerce",
+          "destaque": "IA industrializa ataques fraudulentos na Black Friday 2026, ampliando escala e sofisticação de fraudes contra e-commerce",
+          "categoria": "Tecnologia",
+          "impacto": "alto",
+          "data_pub": "16/nov/2026",
+          "tambem_em": [
+            "varejo",
+            "pagamentos"
+          ]
+        },
+        {
+          "titulo": "IA será principal motor de competitividade para 88% das empresas até 2030",
+          "fonte": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/ia-sera-principal-motor-de-competitividade-para-88-das-empresas-ate-2030/",
+          "destaque": "88% das empresas apontam IA como principal motor de competitividade nos próximos anos",
+          "categoria": "Tendência",
+          "impacto": "alto",
+          "data_pub": "16/nov/2026",
+          "tambem_em": []
+        },
+        {
+          "titulo": "Inteligência Artificial na análise de crédito: como IA² apoia decisões mais seguras e ágeis",
+          "fonte": "Serasa Experian",
+          "url": "https://www.serasaexperian.com.br/conteudos/inteligencia-artificial-na-analise-de-credito/",
+          "destaque": "IA² transforma análise de crédito com decisões mais seguras e ágeis no mercado financeiro",
+          "categoria": "Tecnologia",
+          "impacto": "médio",
+          "data_pub": "09/nov/2026",
+          "tambem_em": [
+            "bancos",
+            "fintechs"
+          ]
+        },
+        {
+          "titulo": "Inteligência artificial pode transformar a fala na principal forma de usar a internet; entenda",
+          "fonte": "Estadão",
+          "url": "https://www.estadao.com.br/economia/negocios/inteligencia-artificial-pode-transformar-a-fala-na-principal-forma-de-usar-a-internet-entenda/",
+          "destaque": "IA transforma interação digital com fala como principal interface de uso da internet",
+          "categoria": "Tendência",
+          "impacto": "médio",
+          "data_pub": "17/nov/2026",
+          "tambem_em": []
+        }
+      ]
+    },
+    "socios": {
+      "resumo": "O varejo supermercadista brasileiro apresenta movimento estratégico com ações de Black Friday agressivas e reestruturações societárias, enquanto enfrenta pressões de endividamento das famílias e desafios operacionais. Companhias aéreas expandem oferta de voos para verão 2026/2027 em contexto de ajustes de capacidade.",
+      "termometro": "neutro",
+      "noticias": [
+        {
+          "titulo": "Maior supermercado do Brasil terá 5 mil ofertas e lojas abertas por 90 horas na Black Friday",
+          "fonte": "Exame",
+          "url": "https://exame.com/negocios/maior-supermercado-do-brasil-tera-5-mil-ofertas-e-lojas-abertas-por-90-horas-na-black-friday/",
+          "destaque": "Carrefour mantém mais de 90 lojas abertas por 90 horas contínuas na Black Friday com 5 mil ofertas promocionais",
+          "categoria": "Mercado",
+          "impacto": "médio",
+          "data_pub": "18/nov/2026",
+          "tambem_em": [
+            "varejo"
+          ]
+        },
+        {
+          "titulo": "Bistek assume três lojas do Nacional e Carrefour no RS",
+          "fonte": "Revista News",
+          "url": "https://revistanews.com.br/2026/11/19/bistek-tres-lojas-nacional-carrefour-rs/",
+          "destaque": "Bistek adquire três lojas do Nacional e Carrefour no Rio Grande do Sul, sinalizando consolidação e reestruturação no setor",
+          "categoria": "Mercado",
+          "impacto": "alto",
+          "data_pub": "19/nov/2026",
+          "tambem_em": [
+            "varejo"
+          ]
+        },
+        {
+          "titulo": "Endividamento das famílias pressiona resultados do Carrefour, Assaí e GPA no 3º trimestre",
+          "fonte": "Money Times",
+          "url": "https://mercadoeconsumo.com.br/16/11/2026/mc-capital/endividamento-das-familias-pressiona-resultados-do-carrefour-assai-e-gpa-no-3o-trimestre/",
+          "destaque": "Endividamento crescente das famílias brasileiras impacta negativamente os resultados das principais redes de supermercados no terceiro trimestre",
+          "categoria": "Mercado",
+          "impacto": "alto",
+          "data_pub": "16/nov/2026",
+          "tambem_em": [
+            "varejo"
+          ]
+        },
+        {
+          "titulo": "GPA aceita pagar R$ 231,8 milhões e põe fim à disputa milionária com a Casas Bahia",
+          "fonte": "Money Times",
+          "url": "https://www.moneytimes.com.br/casas-bahia-bhia3-e-gpa-pcar3-selam-paz-apos-disputa-milionaria/",
+          "destaque": "GPA encerra disputa societária com Casas Bahia mediante pagamento de R$ 231,8 milhões, resolvendo conflito bilionário",
+          "categoria": "Competição",
+          "impacto": "alto",
+          "data_pub": "18/nov/2026",
+          "tambem_em": []
+        },
+        {
+          "titulo": "Justiça permite GPA parcelar dívidas trabalhistas em 72 vezes",
+          "fonte": "Money Times",
+          "url": "https://correiodopovopenedo.com.br/noticia/2026/11/20/justica-permite-gpa-parcelar-dividas-trabalhistas-em-72-vezes",
+          "destaque": "Poder Judiciário autoriza GPA a parcelar passivos trabalhistas em 72 vezes, refletindo desafios operacionais e financeiros",
+          "categoria": "Regulatório",
+          "impacto": "médio",
+          "data_pub": "20/nov/2026",
+          "tambem_em": [
+            "varejo"
+          ]
+        },
+        {
+          "titulo": "Companhias aéreas ampliam oferta de voos para o verão 2026/2027",
+          "fonte": "Agência iNFRA",
+          "url": "https://agenciainfra.com/blog/companhias-aereas-ampliam-oferta-de-voos-para-o-verao-2026-2027/",
+          "destaque": "Companhias aéreas expandem capacidade de voos e criam novas rotas para temporada de verão 2026/2027",
+          "categoria": "Mercado",
+          "impacto": "médio",
+          "data_pub": "23/nov/2026",
+          "tambem_em": []
+        }
+      ]
+    },
+    "classificados": {
+      "resumo": "Sem dados disponíveis",
+      "termometro": "neutro",
+      "noticias": []
+    },
+    "veiculos": {
+      "resumo": "Sem dados disponíveis",
+      "termometro": "neutro",
+      "noticias": []
+    },
+    "seguros": {
+      "resumo": "Sem dados disponíveis",
+      "termometro": "neutro",
+      "noticias": []
+    }
+  }
+}
