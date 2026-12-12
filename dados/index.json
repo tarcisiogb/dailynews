@@ -1,6 +1,10 @@
 {
   "edicoes": [
     {
+      "label": "Sábado, 12 de dezembro de 2026",
+      "arquivo": "2026-12-12.json"
+    },
+    {
       "label": "Quarta-feira, 9 de dezembro de 2026",
       "arquivo": "2026-12-09.json"
     },
@@ -115,10 +119,6 @@
     {
       "label": "Segunda-feira, 5 de outubro de 2026",
       "arquivo": "2026-10-05.json"
-    },
-    {
-      "label": "Sexta-feira, 2 de outubro de 2026",
-      "arquivo": "2026-10-02.json"
     }
   ]
 }
